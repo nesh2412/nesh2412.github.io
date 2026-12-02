@@ -13,11 +13,11 @@ title: Dhanesh Prasad's Portfolio # This is what shows up in the tab of the brow
 
 # Hero Section
 name: Dhanesh Prasad
-headline: headline message
+headline: Robotics & Mechatronics Engineering Student (AI Minor)
 description: >- # dont remove this line. this will ignore all new lines until the next section
-  Write an awesome intro and discuss your highlights and qualification. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+  Final-year Robotics and Mechatronics Engineering student at Monash University
+  (Automation Major, AI Minor) with hands-on experience in autonomous drones,
+  ArduPilot, embedded systems, PLCs, CAD, and applied AI.
 
 # Place your profile image in /assets/images/profile-image/folder and edit the file name
 profile_image: ./assets/images/profile-image/avatar.jpeg
