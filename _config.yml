@@ -45,46 +45,35 @@ external-links:    # input only your own url slug. The icons with missing entrie
 
 # Skills Section - Add the list of your Skills by categories/tools. The indentation for each level needs to be precise. 
 skills:
-  - category: 3D Modeling
+  - category: Drones & Autonomous Systems
     tools:
-    - Onshape
-    - Solidworks
-    - Creo
-    - Fusion 360 (Autodesk)
-    - Blender (for complex shapes or animations)
-    - Siemens NX
-    - Inventor (Autodesk)
-    - CATIA (Dassault Systèmes)
-  - category: Prototyping
+      - ArduPilot & Mission Planner
+      - SITL Simulation & PID Tuning
+      - Flight Controller Setup (Mateksys H743-Slim V3)
+      - UAVLogViewer & Flight Log Analysis
+      - Edge AI & MAVLink Command Pipeline
+  - category: Embedded Systems & Controls
     tools:
-    - SLA
-    - CNC
-    - FDM
-    - SLS
-    - DMLS
-    - PolyJet Printing
-    - Vacuum Casting
-    - Laser Cutting
-    - Water Jet Cutting
-    - Arduino / Raspberry Pi
-    - Breadboarding for circuit testing
-  - category: Design Standards / Practices
+      - STM32 & STM32CubeIDE
+      - Arduino (IDE & Pymata)
+      - Raspberry Pi & NVIDIA Jetson Orin Nano
+      - Siemens PLC (Ladder Logic) & Pneumatics
+      - UART, SPI, Interrupts & Sensor Integration
+      - Electrical Circuits (Design, Analysis & Debugging)
+  - category: Programming & AI
     tools:
-    - GD&T ASME Y14
-    - ISO fits and tolerances
-    - PLM (PTC Windchill / Arena)   
-  - category: PCB Design
+      - Python
+      - C & C++ (OOP)
+      - MATLAB
+      - MIPS Assembly
+      - Applied AI & Edge Inference
+  - category: CAD, Prototyping & Manufacturing
     tools:
-    - Altium Designer
-    - Altium
-    - Eagle 
-    - KiCad
-  - category: Problem Solving / Risk Management
-    tools:
-    - Root Cause Analysis (e.g., 5 Whys, Fishbone Diagram)
-    - DFMEA / PFMEA 
-    - Six Sigma methodologies
-    - Shain Red-X
+      - SolidWorks (CSWA)
+      - 3D Printing & Rapid Prototyping
+      - Machining (Lathing, Milling, Drilling)
+      - Wiring, Soldering & Crimping
+      - Fuel Economy & Drivetrain Efficiency Analysis
 
 
 # Contact Form Setup. Setup an account and copy over the key. When someone fills out the form, it will be received in your email.
